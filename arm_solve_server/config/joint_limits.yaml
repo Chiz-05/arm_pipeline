@@ -1,0 +1,32 @@
+/arm_solve_server:
+  ros__parameters:
+    joint1:
+      lower_limit: -3.14
+      upper_limit: 3.14
+      max_vel: 5.0
+      max_acc: 5.0
+    joint2:
+      lower_limit: -1.3899
+      upper_limit: 2.1749
+      max_vel: 5.0
+      max_acc: 5.0
+    joint3:
+      lower_limit: -2.8600
+      upper_limit: 2.8577
+      max_vel: 5.0
+      max_acc: 5.0
+    joint4:
+      lower_limit: -3.14
+      upper_limit: 3.14
+      max_vel: 5.0
+      max_acc: 5.0
+    joint5:
+      lower_limit: -1.7990
+      upper_limit: 1.8204
+      max_vel: 5.0
+      max_acc: 5.0
+    joint6:
+      lower_limit: -3.14
+      upper_limit: 3.14
+      max_vel: 5.0 
+      max_acc: 5.0

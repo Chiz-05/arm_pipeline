@@ -1,0 +1,5 @@
+arm_solve_server:
+  ros__parameters:
+    arm_action_name: "move_arm"
+    ee_link_name: "tcp_link"
+    planning_frame_id: "base_link"

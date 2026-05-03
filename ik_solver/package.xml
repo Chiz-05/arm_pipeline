@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ik_solver</name>
+  <version>0.0.0</version>
+  <description>Arm kinematics facade built on top of IKFast.</description>
+  <license>Apache-2.0</license>
+  <maintainer email="2188755469@qq.com">zc</maintainer>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>eigen</depend>
+  <depend>types</depend>
+  <depend>ikfast</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
